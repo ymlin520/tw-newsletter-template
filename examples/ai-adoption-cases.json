@@ -3,7 +3,7 @@
   "preheader": "客服、行銷、營運、財務行政、人資 5 個部門的 AI 導入情境。",
   "greeting": "您好",
   "brand": {
-    "name": "澄熠 LUCEVO",
+    "name": "澄好 AutoHao",
     "url": "https://ai.hostswp.com/"
   },
   "issue": {
@@ -56,11 +56,11 @@
     ]
   },
   "signature": {
-    "name": "LUCEVO 團隊",
+    "name": "AutoHao 團隊",
     "title": "AI 自動化工作流規劃",
     "email": "hello@example.com",
     "website": "https://ai.hostswp.com/"
   },
-  "footer": "這是電子報範本的示範內容，文章摘要取自澄熠 LUCEVO 官網。",
+  "footer": "這是電子報範本的示範內容，文章摘要取自澄好 AutoHao 官網。",
   "unsubscribe": "https://example.com/unsubscribe"
 }
